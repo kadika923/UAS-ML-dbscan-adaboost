@@ -1,4 +1,11 @@
 # UAS Machine Learning: DBSCAN dan AdaBoost
+Aplikasi online: https://uas-ml-dbscan-adaboost.streamlit.app/
+
+## Dataset dan hasil
+| Bagian | Dataset | Hasil |
+|---|---|---|
+| Clustering (DBSCAN) | [Wholesale Customers](https://archive.ics.uci.edu/dataset/292/wholesale+customers) | 2 cluster, 59 noise, silhouette 0,197 |
+| Classification (AdaBoost) | [Banknote Authentication](https://archive.ics.uci.edu/dataset/267/banknote+authentication) | Akurasi uji 99,63% (split 80:20) |
 
 ## Isi folder
 | File | Keterangan |
